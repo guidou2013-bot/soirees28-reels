@@ -1587,6 +1587,15 @@
       "caption": "Story rappel Red Night au 22, Dreux, ce soir vendredi 4 décembre, entrée gratuite",
       "quand": "2026-12-04T17:30",
       "statut": "planifie"
+    },
+    {
+      "id": "2026-12-05-le22-golden-night-rappel",
+      "titre": "le22-golden-night-rappel",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-05-le22-golden-night-rappel.jpg",
+      "caption": "Story rappel Golden Night au 22, Dreux, ce soir samedi 5 décembre, entrée gratuite",
+      "quand": "2026-12-05T17:30",
+      "statut": "planifie"
     }
   ]
 }
