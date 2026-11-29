@@ -1567,8 +1567,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-11-29-le22-red-golden-post.jpg",
       "caption": "Red Night et Golden Night au 22, à Dreux : vendredi 4 et samedi 5 décembre 2026.\n\nDJ Mimi aux platines les deux soirs. Vendredi, R&B, afro, latino et hits généralistes, avec une touche de rouge dans la tenue. Samedi, années 80, 90, 2000 et hits actuels, en noir, doré et paillettes.\n\nEntrée gratuite. Le 22, 22 rue des Livraindières, Dreux.\n\n#dreux #soireedreux #eureetloir #soireeschartres #chartres28 #sortirachartres #djmimi",
       "quand": "2026-11-29T16:15",
-      "statut": "planifie",
-      "caption_fb": "Red Night et Golden Night au 22, à Dreux : vendredi 4 et samedi 5 décembre 2026.\n\nDJ Mimi aux platines les deux soirs. Vendredi, R&B, afro, latino et hits généralistes, avec une touche de rouge dans la tenue. Samedi, années 80, 90, 2000 et hits actuels, en noir, doré et paillettes.\n\nEntrée gratuite. Le 22, 22 rue des Livraindières, Dreux."
+      "statut": "publie",
+      "caption_fb": "Red Night et Golden Night au 22, à Dreux : vendredi 4 et samedi 5 décembre 2026.\n\nDJ Mimi aux platines les deux soirs. Vendredi, R&B, afro, latino et hits généralistes, avec une touche de rouge dans la tenue. Samedi, années 80, 90, 2000 et hits actuels, en noir, doré et paillettes.\n\nEntrée gratuite. Le 22, 22 rue des Livraindières, Dreux.",
+      "fb_post_id": "985111601348027_122139109359227974",
+      "fb_done": true,
+      "ig_media_id": "18136483174862031",
+      "ig_done": true
     },
     {
       "id": "2026-11-29-le22-red-golden-story",
@@ -1577,7 +1581,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-11-29-le22-red-golden-story.jpg",
       "caption": "Story Red Night et Golden Night au 22, Dreux, vendredi 4 et samedi 5 décembre, entrée gratuite",
       "quand": "2026-11-29T16:20",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1464339391791785",
+      "fb_done": true,
+      "ig_media_id": "18502905283104903",
+      "ig_done": true
     },
     {
       "id": "2026-12-04-le22-red-night-rappel",
