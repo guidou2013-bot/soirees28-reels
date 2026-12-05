@@ -1607,7 +1607,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-05-le22-golden-night-rappel.jpg",
       "caption": "Story rappel Golden Night au 22, Dreux, ce soir samedi 5 décembre, entrée gratuite",
       "quand": "2026-12-05T17:30",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1778052323286033",
+      "fb_done": true,
+      "ig_media_id": "18151346758571077",
+      "ig_done": true
     }
   ]
 }
