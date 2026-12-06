@@ -1620,8 +1620,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-06-le22-bad-girls-night-post.jpg",
       "caption": "Bad Girls Night au 22, à Dreux : vendredi 11 décembre 2026.\n\nDJ Mimi : R&B, afro, latino et hits actuels. Une bouteille de bulle offerte pour un groupe de 6 filles avant 22h.\n\nEntrée gratuite. Le 22, 22 rue des Livraindières, Dreux.\n\n#dreux #soireedreux #eureetloir #soireeschartres #chartres28 #sortirachartres #djmimi",
       "quand": "2026-12-06T20:10",
-      "statut": "planifie",
-      "caption_fb": "Bad Girls Night au 22, à Dreux : vendredi 11 décembre 2026.\n\nDJ Mimi : R&B, afro, latino et hits actuels. Une bouteille de bulle offerte pour un groupe de 6 filles avant 22h.\n\nEntrée gratuite. Le 22, 22 rue des Livraindières, Dreux."
+      "statut": "publie",
+      "caption_fb": "Bad Girls Night au 22, à Dreux : vendredi 11 décembre 2026.\n\nDJ Mimi : R&B, afro, latino et hits actuels. Une bouteille de bulle offerte pour un groupe de 6 filles avant 22h.\n\nEntrée gratuite. Le 22, 22 rue des Livraindières, Dreux.",
+      "fb_post_id": "985111601348027_122139757971227974",
+      "fb_done": true,
+      "ig_media_id": "18043042148891235",
+      "ig_done": true
     },
     {
       "id": "2026-12-06-le22-ice-queen-post",
@@ -1630,8 +1634,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-06-le22-ice-queen-post.jpg",
       "caption": "Ice Queen Party au 22, à Dreux : samedi 12 décembre 2026.\n\n« Dehors il fait froid, dedans ça brûle. » DJ Mimi aux platines, musique généraliste et hits incontournables.\n\nEntrée gratuite. Le 22, 22 rue des Livraindières, Dreux.\n\n#dreux #soireedreux #eureetloir #soireeschartres #chartres28 #sortirachartres #djmimi",
       "quand": "2026-12-06T20:15",
-      "statut": "planifie",
-      "caption_fb": "Ice Queen Party au 22, à Dreux : samedi 12 décembre 2026.\n\n« Dehors il fait froid, dedans ça brûle. » DJ Mimi aux platines, musique généraliste et hits incontournables.\n\nEntrée gratuite. Le 22, 22 rue des Livraindières, Dreux."
+      "statut": "publie",
+      "caption_fb": "Ice Queen Party au 22, à Dreux : samedi 12 décembre 2026.\n\n« Dehors il fait froid, dedans ça brûle. » DJ Mimi aux platines, musique généraliste et hits incontournables.\n\nEntrée gratuite. Le 22, 22 rue des Livraindières, Dreux.",
+      "fb_post_id": "985111601348027_122139758073227974",
+      "fb_done": true,
+      "ig_media_id": "18122103728098969",
+      "ig_done": true
     },
     {
       "id": "2026-12-06-le22-bad-girls-night-story",
@@ -1640,7 +1648,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-06-le22-bad-girls-night-story.jpg",
       "caption": "Story Bad Girls Night au 22, Dreux, vendredi 11 décembre, bulle offerte pour 6 filles avant 22h, entrée gratuite",
       "quand": "2026-12-06T20:20",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1105206525896654",
+      "fb_done": true,
+      "ig_media_id": "17881143282576683",
+      "ig_done": true
     },
     {
       "id": "2026-12-06-le22-ice-queen-story",
@@ -1649,7 +1661,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-06-le22-ice-queen-story.jpg",
       "caption": "Story Ice Queen Party au 22, Dreux, samedi 12 décembre, entrée gratuite",
       "quand": "2026-12-06T20:25",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1017192360854141",
+      "fb_done": true,
+      "ig_media_id": "18030718043868583",
+      "ig_done": true
     },
     {
       "id": "2026-12-11-le22-bad-girls-rappel",
