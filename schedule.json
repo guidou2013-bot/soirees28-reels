@@ -1641,6 +1641,15 @@
       "caption": "Story Bad Girls Night au 22, Dreux, vendredi 11 décembre, bulle offerte pour 6 filles avant 22h, entrée gratuite",
       "quand": "2026-12-06T20:20",
       "statut": "planifie"
+    },
+    {
+      "id": "2026-12-06-le22-ice-queen-story",
+      "titre": "le22-ice-queen-story",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-06-le22-ice-queen-story.jpg",
+      "caption": "Story Ice Queen Party au 22, Dreux, samedi 12 décembre, entrée gratuite",
+      "quand": "2026-12-06T20:25",
+      "statut": "planifie"
     }
   ]
 }
