@@ -1659,6 +1659,15 @@
       "caption": "Story rappel Bad Girls Night au 22, Dreux, ce soir vendredi 11 décembre, entrée gratuite",
       "quand": "2026-12-11T17:30",
       "statut": "planifie"
+    },
+    {
+      "id": "2026-12-12-le22-ice-queen-rappel",
+      "titre": "le22-ice-queen-rappel",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-12-le22-ice-queen-rappel.jpg",
+      "caption": "Story rappel Ice Queen Party au 22, Dreux, ce soir samedi 12 décembre, entrée gratuite",
+      "quand": "2026-12-12T17:30",
+      "statut": "planifie"
     }
   ]
 }
