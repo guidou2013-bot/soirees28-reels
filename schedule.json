@@ -1632,6 +1632,15 @@
       "quand": "2026-12-06T20:15",
       "statut": "planifie",
       "caption_fb": "Ice Queen Party au 22, à Dreux : samedi 12 décembre 2026.\n\n« Dehors il fait froid, dedans ça brûle. » DJ Mimi aux platines, musique généraliste et hits incontournables.\n\nEntrée gratuite. Le 22, 22 rue des Livraindières, Dreux."
+    },
+    {
+      "id": "2026-12-06-le22-bad-girls-night-story",
+      "titre": "le22-bad-girls-night-story",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-06-le22-bad-girls-night-story.jpg",
+      "caption": "Story Bad Girls Night au 22, Dreux, vendredi 11 décembre, bulle offerte pour 6 filles avant 22h, entrée gratuite",
+      "quand": "2026-12-06T20:20",
+      "statut": "planifie"
     }
   ]
 }
