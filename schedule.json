@@ -1730,6 +1730,15 @@
       "caption": "Story Girl On Mic 2, Le Harvey, Chartres, samedi 12 décembre 20h, soirée 100 % filles",
       "quand": "2026-12-07T22:02",
       "statut": "planifie"
+    },
+    {
+      "id": "2026-12-12-cocomoune-girl-on-mic-2-rappel",
+      "titre": "cocomoune-girl-on-mic-2-rappel",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-12-cocomoune-girl-on-mic-2-rappel.jpg",
+      "caption": "Story rappel Girl On Mic 2, Le Harvey, Chartres, ce soir samedi 12 décembre 20h",
+      "quand": "2026-12-12T17:35",
+      "statut": "planifie"
     }
   ]
 }
