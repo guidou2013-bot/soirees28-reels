@@ -1692,8 +1692,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-07-rats-des-chants-guinguette-billetterie-p.jpg",
       "caption": "La billetterie de la 10e Guinguette des Rats des Chants est ouverte : 17, 18 et 19 juin 2027 à Fontaine-la-Guyon.\n\nPass 3 jours « à l'aveugle » à 51 €, avec un T-shirt collector offert. Limité à 500 pass.\n\nVente en ligne (QR code du flyer, lien chez @lesratsdeschants) ou chez Vaness et Kiki.\n\n#fontainelaguyon #guinguette #lesratsdeschants #eureetloir #soireeschartres #chartres28 #sortirachartres",
       "quand": "2026-12-07T20:10",
-      "statut": "planifie",
-      "caption_fb": "La billetterie de la 10e Guinguette des Rats des Chants est ouverte : 17, 18 et 19 juin 2027 à Fontaine-la-Guyon.\n\nPass 3 jours « à l'aveugle » à 51 €, avec un T-shirt collector offert. Limité à 500 pass.\n\nVente en ligne (QR code du flyer, lien sur la page Les Rats des Chants) ou chez Vaness et Kiki."
+      "statut": "publie",
+      "caption_fb": "La billetterie de la 10e Guinguette des Rats des Chants est ouverte : 17, 18 et 19 juin 2027 à Fontaine-la-Guyon.\n\nPass 3 jours « à l'aveugle » à 51 €, avec un T-shirt collector offert. Limité à 500 pass.\n\nVente en ligne (QR code du flyer, lien sur la page Les Rats des Chants) ou chez Vaness et Kiki.",
+      "fb_post_id": "985111601348027_122139869211227974",
+      "fb_done": true,
+      "ig_media_id": "17870242245678513",
+      "ig_done": true
     },
     {
       "id": "2026-12-07-rats-des-chants-guinguette-billetterie-s",
@@ -1702,7 +1706,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-07-rats-des-chants-guinguette-billetterie-s.jpg",
       "caption": "Story billetterie ouverte, 10e Guinguette des Rats des Chants, 17 au 19 juin 2027, Fontaine-la-Guyon, pass 3 jours 51 euros",
       "quand": "2026-12-07T20:15",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1713575496968384",
+      "fb_done": true,
+      "ig_media_id": "18103263425295002",
+      "ig_done": true
     }
   ]
 }
