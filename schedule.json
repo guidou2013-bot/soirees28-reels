@@ -1721,6 +1721,15 @@
       "quand": "2026-12-07T21:59",
       "statut": "planifie",
       "caption_fb": "Girl On Mic 2 au Harvey, à Chartres : samedi 12 décembre 2026, de 20h à 23h.\n\nSoirée 100 % filles, micro ouvert, RnB et zouk. Entrée 15 € avec une consommation comprise, restauration sur place.\n\nInfos : Cocomoune Club"
+    },
+    {
+      "id": "2026-12-07-cocomoune-girl-on-mic-2-story",
+      "titre": "cocomoune-girl-on-mic-2-story",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-07-cocomoune-girl-on-mic-2-story.jpg",
+      "caption": "Story Girl On Mic 2, Le Harvey, Chartres, samedi 12 décembre 20h, soirée 100 % filles",
+      "quand": "2026-12-07T22:02",
+      "statut": "planifie"
     }
   ]
 }
