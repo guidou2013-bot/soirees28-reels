@@ -1694,6 +1694,15 @@
       "quand": "2026-12-07T20:10",
       "statut": "planifie",
       "caption_fb": "La billetterie de la 10e Guinguette des Rats des Chants est ouverte : 17, 18 et 19 juin 2027 à Fontaine-la-Guyon.\n\nPass 3 jours « à l'aveugle » à 51 €, avec un T-shirt collector offert. Limité à 500 pass.\n\nVente en ligne (QR code du flyer, lien sur la page Les Rats des Chants) ou chez Vaness et Kiki."
+    },
+    {
+      "id": "2026-12-07-rats-des-chants-guinguette-billetterie-s",
+      "titre": "rats-des-chants-guinguette-billetterie-story",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-07-rats-des-chants-guinguette-billetterie-s.jpg",
+      "caption": "Story billetterie ouverte, 10e Guinguette des Rats des Chants, 17 au 19 juin 2027, Fontaine-la-Guyon, pass 3 jours 51 euros",
+      "quand": "2026-12-07T20:15",
+      "statut": "planifie"
     }
   ]
 }
