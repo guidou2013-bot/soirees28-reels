@@ -15,7 +15,7 @@ SYS_TOKEN = os.environ.get("META_PAGE_TOKEN", "").strip()
 PAGE_TOKEN = None
 DRY = os.environ.get("DRY_RUN", "") == "1"
 GRACE_HOURS = 12
-GRACE_RAPPEL_HOURS = 4  # story « rappel ce soir » (id en -rappel) : plus rien apres 4 h de retard (10/12/2026)
+RAPPEL_LIMITE = (21, 30)  # story « rappel ce soir » (id en -rappel) : plus rien apres 21h30 (Paris) le jour meme (10/12/2026)
 FB_MIN_LEAD = timedelta(minutes=15)
 FB_MAX_LEAD = timedelta(days=28)  # Meta refuse au-dela de 29 jours : on garde une marge
 PAGE_NAME_HINT = "soireeschartres28"
@@ -136,8 +136,13 @@ def main():
         est_video = bool(p.get("video"))
         story = p.get("type") == "story"
         titre = p.get("titre", p["id"])
-        grace_h = GRACE_RAPPEL_HOURS if str(p["id"]).endswith("-rappel") else GRACE_HOURS
-        dans_fenetre = timedelta(0) <= (now - quand) <= timedelta(hours=grace_h)
+        if str(p["id"]).endswith("-rappel"):
+            limite = quand.replace(hour=RAPPEL_LIMITE[0], minute=RAPPEL_LIMITE[1], second=0, microsecond=0)
+            motif_manque = f"pas parti avant {RAPPEL_LIMITE[0]}h{RAPPEL_LIMITE[1]:02d}"
+        else:
+            limite = quand + timedelta(hours=GRACE_HOURS)
+            motif_manque = f"plus de {GRACE_HOURS} h de retard"
+        dans_fenetre = quand <= now <= limite
 
         # FACEBOOK (feed) : programmation native, une seule fois
         if not story and not p.get("fb_done"):
@@ -190,9 +195,9 @@ def main():
             p["statut"] = "publie"
         elif p.get("fb_done") or p.get("ig_done"):
             p["statut"] = "partiel"
-        if (now - quand) > timedelta(hours=grace_h) and p["statut"] != "publie":
+        if now > limite and p["statut"] != "publie":
             p["statut"] = "manque"
-            BILAN.append(f"MANQUE (plus de {grace_h} h de retard, a replanifier) : {titre}")
+            BILAN.append(f"MANQUE ({motif_manque}, a replanifier) : {titre}")
 
     json.dump(sched, open("schedule.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"\n{now:%d/%m %H:%M} | {changed} action(s).")

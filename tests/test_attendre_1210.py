@@ -16,7 +16,7 @@ RACINE = Path(__file__).resolve().parent.parent
 POSTS = [
     {"id": "2026-12-11-le22-bad-girls-rappel", "quand": "2026-12-11T17:30", "statut": "planifie"},
     {"id": "2026-12-12-le22-ice-queen-rappel", "quand": "2026-12-12T17:30", "statut": "planifie"},
-    {"id": "2026-12-12-cocomoune-girl-on-mic-2-rappel", "quand": "2026-12-12T17:35", "statut": "planifie"},
+    {"id": "2026-12-12-cocomoune-girl-on-mic-2-rappel", "quand": "2026-12-12T17:30", "statut": "planifie"},
 ]
 
 
@@ -48,18 +48,14 @@ class Attendre1210(unittest.TestCase):
         self.assertEqual(s, (5 * 3600 + 20 * 60) + 30)  # 5 h 20 + 30 s
         self.assertLess(s / 60 + 10, 350)  # reste sous timeout-minutes, avec 10 min pour publier
 
-    def test_12_12_a_12h10_dort_jusqu_au_premier_des_deux(self):
+    def test_12_12_a_12h10_dort_jusqu_a_17h30_pour_les_deux(self):
         self.assertEqual(dormir_a(datetime(2026, 12, 12, 12, 10)), 5 * 3600 + 20 * 60 + 30)
 
     def test_trop_tot_ne_dort_pas(self):
         self.assertIsNone(dormir_a(datetime(2026, 12, 11, 11, 55)))  # 17:30 hors des 5 h 30
 
     def test_apres_l_heure_ne_dort_pas(self):
-        self.assertIsNone(dormir_a(datetime(2026, 12, 11, 18, 0)))  # publish.py rattrape (4 h)
-
-    def test_second_lancement_apres_ice_queen_attend_girl_on_mic(self):
-        posts = [dict(POSTS[1], statut="publie", ig_done=True), POSTS[2]]
-        self.assertEqual(dormir_a(datetime(2026, 12, 12, 17, 31), posts), 4 * 60 + 30)
+        self.assertIsNone(dormir_a(datetime(2026, 12, 11, 18, 0)))  # publish.py rattrape (jusqu'a 21h30)
 
 
 if __name__ == "__main__":

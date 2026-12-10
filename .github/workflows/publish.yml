@@ -85,8 +85,9 @@ jobs:
           $BILAN"
           fi
           [ -z "$BILAN" ] && exit 0
-          curl -s -X POST "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
+          curl -sS -f --max-time 30 -X POST "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
             --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
             --data-urlencode "text=Reels Soirees Chartres 28
           $BILAN" \
-            -d "disable_web_page_preview=true" > /dev/null
+            -d "disable_web_page_preview=true" > /dev/null \
+            || { echo "::error::Bilan Telegram NON envoye (curl code $?)"; exit 1; }
