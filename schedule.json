@@ -1674,7 +1674,7 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-11-le22-bad-girls-rappel.jpg",
       "caption": "Story rappel Bad Girls Night au 22, Dreux, ce soir vendredi 11 décembre, entrée gratuite",
       "quand": "2026-12-11T17:30",
-      "statut": "planifie"
+      "statut": "annule"
     },
     {
       "id": "2026-12-12-le22-ice-queen-rappel",
@@ -1683,7 +1683,7 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-12-le22-ice-queen-rappel.jpg",
       "caption": "Story rappel Ice Queen Party au 22, Dreux, ce soir samedi 12 décembre, entrée gratuite",
       "quand": "2026-12-12T17:30",
-      "statut": "planifie"
+      "statut": "annule"
     },
     {
       "id": "2026-12-07-rats-des-chants-guinguette-billetterie-p",
@@ -1746,7 +1746,7 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-12-cocomoune-girl-on-mic-2-rappel.jpg",
       "caption": "Story rappel Girl On Mic 2, Le Harvey, Chartres, ce soir samedi 12 décembre 20h",
       "quand": "2026-12-12T17:35",
-      "statut": "planifie"
+      "statut": "annule"
     }
   ]
 }
