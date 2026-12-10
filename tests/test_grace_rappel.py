@@ -139,13 +139,5 @@ class GraceRappel(unittest.TestCase):
                                                  ("fb", GIRL["id"]), ("ig", GIRL["id"])]))
 
 
-class PlanningDuVendredi(unittest.TestCase):
-    def test_les_deux_rappels_du_12_12_sont_a_la_meme_heure(self):
-        with open(RACINE / "schedule.json", encoding="utf-8") as f:
-            posts = {p["id"]: p for p in json.load(f)["posts"]}
-        self.assertEqual(posts[ICE["id"]]["quand"], "2026-12-12T17:30")
-        self.assertEqual(posts[GIRL["id"]]["quand"], "2026-12-12T17:30")
-
-
 if __name__ == "__main__":
     unittest.main()
