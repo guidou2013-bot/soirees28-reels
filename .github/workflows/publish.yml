@@ -17,6 +17,10 @@ on:
         description: "Test connexion (1 = verifie Page/IG puis stop)"
         required: false
         default: "0"
+      attendre:
+        description: "1 = dort jusqu'au prochain post des 5 h 30 a venir, comme le cron (lancement en avance depuis le PC)"
+        required: false
+        default: "0"
 
 concurrency:
   group: publish
@@ -35,11 +39,11 @@ jobs:
           ref: main
 
       - name: Attendre l'heure du prochain post
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || github.event.inputs.attendre == '1'
         run: python attendre.py
 
       - name: Recuperer la derniere version du planning
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || github.event.inputs.attendre == '1'
         run: git pull --rebase origin main
 
       - name: Publier
