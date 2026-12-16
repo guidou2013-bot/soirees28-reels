@@ -1747,6 +1747,15 @@
       "caption": "Story rappel Girl On Mic 2, Le Harvey, Chartres, ce soir samedi 12 décembre 20h",
       "quand": "2026-12-12T17:35",
       "statut": "annule"
+    },
+    {
+      "id": "2026-12-16-annonce-test-nouveau",
+      "titre": "annonce-test-nouveau",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-16-annonce-test-nouveau.jpg",
+      "caption": "Story info : on teste du nouveau, petits retards ou bugs possibles, merci de nous suivre et pour votre patience",
+      "quand": "2026-12-16T09:43",
+      "statut": "planifie"
     }
   ]
 }
