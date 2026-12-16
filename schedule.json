@@ -1755,7 +1755,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-16-annonce-test-nouveau.jpg",
       "caption": "Story info : on teste du nouveau, petits retards ou bugs possibles, merci de nous suivre et pour votre patience",
       "quand": "2026-12-16T09:43",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1188715053849508",
+      "fb_done": true,
+      "ig_media_id": "18134483959903729",
+      "ig_done": true
     }
   ]
 }
