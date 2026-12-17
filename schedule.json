@@ -1782,7 +1782,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-17-palace-vcp-1812-story-corrigee.jpg",
       "caption": "Story Vendredi c'est permis au Palace Platinium, Bonneval, vendredi 18 décembre, 23h",
       "quand": "2026-12-17T21:30",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1753804689639705",
+      "fb_done": true,
+      "ig_media_id": "18106794122434165",
+      "ig_done": true
     },
     {
       "id": "2026-12-17-chanzy-80-90-1912-post-corrige",
@@ -1791,10 +1795,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-17-chanzy-80-90-1912-post-corrige.jpg",
       "caption": "Ambiance musicale années 80 & 90 au Chanzy Bar, à Chartres : samedi 19 décembre 2026.\n\nLes tubes des années 80 et 90 toute la soirée. Ouvert le samedi de 14h à 2h.\n\nChanzy Bar, Chartres.\n\n#chartres #soireechartres #chartres28 #sortirachartres #eureetloir #annees80 #annees90",
       "quand": "2026-12-17T21:36",
-      "statut": "partiel",
+      "statut": "publie",
       "caption_fb": "Ambiance musicale années 80 & 90 au Chanzy Bar, à Chartres : samedi 19 décembre 2026.\n\nLes tubes des années 80 et 90 toute la soirée. Ouvert le samedi de 14h à 2h.\n\nChanzy Bar, Chartres.",
       "fb_post_id": "985111601348027_122140776057227974",
-      "fb_done": true
+      "fb_done": true,
+      "ig_media_id": "18141095635812544",
+      "ig_done": true
     },
     {
       "id": "2026-12-17-chanzy-80-90-1912-story-corrigee",
@@ -1803,7 +1809,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-17-chanzy-80-90-1912-story-corrigee.jpg",
       "caption": "Story Ambiance musicale années 80 & 90 au Chanzy Bar, Chartres, samedi 19 décembre",
       "quand": "2026-12-17T21:39",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "2229365314368086",
+      "fb_done": true,
+      "ig_media_id": "18118753670157360",
+      "ig_done": true
     },
     {
       "id": "2026-12-18-palace-vcp-1812-rappel",
