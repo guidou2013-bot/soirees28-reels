@@ -1798,6 +1798,15 @@
       "caption": "Story Ambiance musicale années 80 & 90 au Chanzy Bar, Chartres, samedi 19 décembre",
       "quand": "2026-12-17T21:39",
       "statut": "planifie"
+    },
+    {
+      "id": "2026-12-18-palace-vcp-1812-rappel",
+      "titre": "palace-vcp-1812-rappel",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-18-palace-vcp-1812-rappel.jpg",
+      "caption": "Story rappel Vendredi c'est permis au Palace Platinium, Bonneval, ce soir vendredi 18 décembre, 23h",
+      "quand": "2026-12-18T17:30",
+      "statut": "planifie"
     }
   ]
 }
