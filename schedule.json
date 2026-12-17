@@ -1770,6 +1770,15 @@
       "quand": "2026-12-17T21:27",
       "statut": "planifie",
       "caption_fb": "Vendredi c'est permis au Palace Platinium, à Bonneval : vendredi 18 décembre 2026, à partir de 23h.\n\nEntrée gratuite de 23h à 23h30. Tenue correcte exigée.\n\nDiscothèque Palace Platinium, rue de Châteaudun, 28800 Bonneval."
+    },
+    {
+      "id": "2026-12-17-palace-vcp-1812-story-corrigee",
+      "titre": "palace-vcp-1812-story-corrigee",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-17-palace-vcp-1812-story-corrigee.jpg",
+      "caption": "Story Vendredi c'est permis au Palace Platinium, Bonneval, vendredi 18 décembre, 23h",
+      "quand": "2026-12-17T21:30",
+      "statut": "planifie"
     }
   ]
 }
