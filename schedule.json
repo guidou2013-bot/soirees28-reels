@@ -1768,8 +1768,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-17-palace-vcp-1812-post-corrige.jpg",
       "caption": "Vendredi c'est permis au Palace Platinium, à Bonneval : vendredi 18 décembre 2026, à partir de 23h.\n\nEntrée gratuite de 23h à 23h30. Tenue correcte exigée.\n\nDiscothèque Palace Platinium, rue de Châteaudun, 28800 Bonneval.\n\n#bonneval #eureetloir #chartres28 #soireeschartres #sortirachartres #discotheque #palaceplatinium",
       "quand": "2026-12-17T21:27",
-      "statut": "planifie",
-      "caption_fb": "Vendredi c'est permis au Palace Platinium, à Bonneval : vendredi 18 décembre 2026, à partir de 23h.\n\nEntrée gratuite de 23h à 23h30. Tenue correcte exigée.\n\nDiscothèque Palace Platinium, rue de Châteaudun, 28800 Bonneval."
+      "statut": "publie",
+      "caption_fb": "Vendredi c'est permis au Palace Platinium, à Bonneval : vendredi 18 décembre 2026, à partir de 23h.\n\nEntrée gratuite de 23h à 23h30. Tenue correcte exigée.\n\nDiscothèque Palace Platinium, rue de Châteaudun, 28800 Bonneval.",
+      "fb_post_id": "985111601348027_122140775907227974",
+      "fb_done": true,
+      "ig_media_id": "18109565810002501",
+      "ig_done": true
     },
     {
       "id": "2026-12-17-palace-vcp-1812-story-corrigee",
@@ -1787,8 +1791,10 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-17-chanzy-80-90-1912-post-corrige.jpg",
       "caption": "Ambiance musicale années 80 & 90 au Chanzy Bar, à Chartres : samedi 19 décembre 2026.\n\nLes tubes des années 80 et 90 toute la soirée. Ouvert le samedi de 14h à 2h.\n\nChanzy Bar, Chartres.\n\n#chartres #soireechartres #chartres28 #sortirachartres #eureetloir #annees80 #annees90",
       "quand": "2026-12-17T21:36",
-      "statut": "planifie",
-      "caption_fb": "Ambiance musicale années 80 & 90 au Chanzy Bar, à Chartres : samedi 19 décembre 2026.\n\nLes tubes des années 80 et 90 toute la soirée. Ouvert le samedi de 14h à 2h.\n\nChanzy Bar, Chartres."
+      "statut": "partiel",
+      "caption_fb": "Ambiance musicale années 80 & 90 au Chanzy Bar, à Chartres : samedi 19 décembre 2026.\n\nLes tubes des années 80 et 90 toute la soirée. Ouvert le samedi de 14h à 2h.\n\nChanzy Bar, Chartres.",
+      "fb_post_id": "985111601348027_122140776057227974",
+      "fb_done": true
     },
     {
       "id": "2026-12-17-chanzy-80-90-1912-story-corrigee",
