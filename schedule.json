@@ -1822,7 +1822,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-18-palace-vcp-1812-rappel.jpg",
       "caption": "Story rappel Vendredi c'est permis au Palace Platinium, Bonneval, ce soir vendredi 18 décembre, 23h",
       "quand": "2026-12-18T17:30",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1556547276313129",
+      "fb_done": true,
+      "ig_media_id": "18119058143163938",
+      "ig_done": true
     },
     {
       "id": "2026-12-19-chanzy-80-90-1912-rappel",
