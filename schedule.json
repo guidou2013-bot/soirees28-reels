@@ -1848,8 +1848,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-23-le-22-dancehall-25-dec-post.jpg",
       "caption": "Vendredi 25 décembre · Le 22, Dreux\nSoirée Généraliste & Dancehall\nInfos : @le22club.restaurant\n\n#chartres #soireeschartres #chartres28 #eureetloir #sortirachartres #soireechartres #le22",
       "quand": "2026-12-23T15:30",
-      "statut": "planifie",
-      "caption_fb": "Vendredi 25 décembre · Le 22, Dreux\nSoirée Généraliste & Dancehall\nInfos : @le22club.restaurant"
+      "statut": "publie",
+      "caption_fb": "Vendredi 25 décembre · Le 22, Dreux\nSoirée Généraliste & Dancehall\nInfos : @le22club.restaurant",
+      "fb_post_id": "985111601348027_122141289627227974",
+      "fb_done": true,
+      "ig_media_id": "18133520089855664",
+      "ig_done": true
     },
     {
       "id": "2026-12-23-le-22-dancehall-25-dec-story",
@@ -1858,7 +1862,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-23-le-22-dancehall-25-dec-story.jpg",
       "caption": "Story Soirée Généraliste & Dancehall, Le 22, 25 décembre",
       "quand": "2026-12-23T15:35",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1686530866527061",
+      "fb_done": true,
+      "ig_media_id": "18085368362384593",
+      "ig_done": true
     },
     {
       "id": "2026-12-25-le-22-dancehall-25-dec-rappel",
@@ -1876,8 +1884,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-23-le-22-dancehall-26-dec-post.jpg",
       "caption": "Samedi 26 décembre · Le 22, Dreux\nSoirée Généraliste & Dancehall\nInfos : @le22club.restaurant\n\n#chartres #soireeschartres #chartres28 #eureetloir #sortirachartres #soireechartres #le22",
       "quand": "2026-12-23T16:30",
-      "statut": "planifie",
-      "caption_fb": "Samedi 26 décembre · Le 22, Dreux\nSoirée Généraliste & Dancehall\nInfos : @le22club.restaurant"
+      "statut": "publie",
+      "caption_fb": "Samedi 26 décembre · Le 22, Dreux\nSoirée Généraliste & Dancehall\nInfos : @le22club.restaurant",
+      "fb_post_id": "985111601348027_122141289867227974",
+      "fb_done": true,
+      "ig_media_id": "18061705436660098",
+      "ig_done": true
     },
     {
       "id": "2026-12-23-le-22-dancehall-26-dec-story",
@@ -1886,7 +1898,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-23-le-22-dancehall-26-dec-story.jpg",
       "caption": "Story Soirée Généraliste & Dancehall, Le 22, 26 décembre",
       "quand": "2026-12-23T16:35",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1582256780596645",
+      "fb_done": true,
+      "ig_media_id": "18173526316472716",
+      "ig_done": true
     },
     {
       "id": "2026-12-26-le-22-dancehall-26-dec-rappel",
