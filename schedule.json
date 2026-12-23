@@ -1850,6 +1850,15 @@
       "quand": "2026-12-23T15:30",
       "statut": "planifie",
       "caption_fb": "Vendredi 25 décembre · Le 22, Dreux\nSoirée Généraliste & Dancehall\nInfos : @le22club.restaurant"
+    },
+    {
+      "id": "2026-12-23-le-22-dancehall-25-dec-story",
+      "titre": "Le 22 dancehall 25 dec story",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-23-le-22-dancehall-25-dec-story.jpg",
+      "caption": "Story Soirée Généraliste & Dancehall, Le 22, 25 décembre",
+      "quand": "2026-12-23T15:35",
+      "statut": "planifie"
     }
   ]
 }
