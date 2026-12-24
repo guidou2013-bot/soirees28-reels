@@ -1920,8 +1920,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-24-qg-merry-christmas-25-dec-post.jpg",
       "caption": "Nuit du vendredi 25 au samedi 26 décembre, 0h · QG Club, Saint-Prest\nF*CKING MERRY CHRISTMAS\nInfos : @qgchartres\n\n#chartres #soireeschartres #chartres28 #eureetloir #sortirachartres #soireechartres #clubchartres #qgclub",
       "quand": "2026-12-24T09:30",
-      "statut": "planifie",
-      "caption_fb": "Nuit du vendredi 25 au samedi 26 décembre, 0h · QG Club, Saint-Prest\nF*CKING MERRY CHRISTMAS\nInfos : @qgchartres"
+      "statut": "publie",
+      "caption_fb": "Nuit du vendredi 25 au samedi 26 décembre, 0h · QG Club, Saint-Prest\nF*CKING MERRY CHRISTMAS\nInfos : @qgchartres",
+      "fb_post_id": "985111601348027_122141367417227974",
+      "fb_done": true,
+      "ig_media_id": "18025123775956802",
+      "ig_done": true
     },
     {
       "id": "2026-12-24-qg-merry-christmas-25-dec-story",
@@ -1930,7 +1934,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-24-qg-merry-christmas-25-dec-story.jpg",
       "caption": "Story F*CKING MERRY CHRISTMAS, QG Club, vendredi 25 décembre",
       "quand": "2026-12-24T09:35",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1033824595887440",
+      "fb_done": true,
+      "ig_media_id": "18130449646908119",
+      "ig_done": true
     },
     {
       "id": "2026-12-25-qg-merry-christmas-25-dec-rappel",
@@ -1948,8 +1956,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-24-qg-rosso-vs-nala-26-dec-post.jpg",
       "caption": "Nuit du samedi 26 au dimanche 27 décembre, 0h · QG Club, Saint-Prest\nROSSO vs NALA\nInfos : @qgchartres\n\n#chartres #soireeschartres #chartres28 #eureetloir #sortirachartres #soireechartres #clubchartres #qgclub",
       "quand": "2026-12-24T10:30",
-      "statut": "planifie",
-      "caption_fb": "Nuit du samedi 26 au dimanche 27 décembre, 0h · QG Club, Saint-Prest\nROSSO vs NALA\nInfos : @qgchartres"
+      "statut": "publie",
+      "caption_fb": "Nuit du samedi 26 au dimanche 27 décembre, 0h · QG Club, Saint-Prest\nROSSO vs NALA\nInfos : @qgchartres",
+      "fb_post_id": "985111601348027_122141367735227974",
+      "fb_done": true,
+      "ig_media_id": "18036376526686113",
+      "ig_done": true
     },
     {
       "id": "2026-12-24-qg-rosso-vs-nala-26-dec-story",
@@ -1958,7 +1970,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-24-qg-rosso-vs-nala-26-dec-story.jpg",
       "caption": "Story ROSSO vs NALA, QG Club, samedi 26 décembre",
       "quand": "2026-12-24T10:35",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1225364650159048",
+      "fb_done": true,
+      "ig_media_id": "18106694423651672",
+      "ig_done": true
     },
     {
       "id": "2026-12-26-qg-rosso-vs-nala-26-dec-rappel",
