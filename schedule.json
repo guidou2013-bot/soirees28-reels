@@ -1931,6 +1931,15 @@
       "caption": "Story F*CKING MERRY CHRISTMAS, QG Club, vendredi 25 décembre",
       "quand": "2026-12-24T09:35",
       "statut": "planifie"
+    },
+    {
+      "id": "2026-12-25-qg-merry-christmas-25-dec-rappel",
+      "titre": "QG Merry Christmas 25 dec rappel",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-25-qg-merry-christmas-25-dec-rappel.jpg",
+      "caption": "Story F*CKING MERRY CHRISTMAS, QG Club, vendredi 25 décembre",
+      "quand": "2026-12-25T19:00",
+      "statut": "planifie"
     }
   ]
 }
