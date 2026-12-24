@@ -1922,6 +1922,15 @@
       "quand": "2026-12-24T09:30",
       "statut": "planifie",
       "caption_fb": "Nuit du vendredi 25 au samedi 26 décembre, 0h · QG Club, Saint-Prest\nF*CKING MERRY CHRISTMAS\nInfos : @qgchartres"
+    },
+    {
+      "id": "2026-12-24-qg-merry-christmas-25-dec-story",
+      "titre": "QG Merry Christmas 25 dec story",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-24-qg-merry-christmas-25-dec-story.jpg",
+      "caption": "Story F*CKING MERRY CHRISTMAS, QG Club, vendredi 25 décembre",
+      "quand": "2026-12-24T09:35",
+      "statut": "planifie"
     }
   ]
 }
