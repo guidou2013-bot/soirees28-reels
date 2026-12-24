@@ -1959,6 +1959,15 @@
       "caption": "Story ROSSO vs NALA, QG Club, samedi 26 décembre",
       "quand": "2026-12-24T10:35",
       "statut": "planifie"
+    },
+    {
+      "id": "2026-12-26-qg-rosso-vs-nala-26-dec-rappel",
+      "titre": "QG Rosso vs Nala 26 dec rappel",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-26-qg-rosso-vs-nala-26-dec-rappel.jpg",
+      "caption": "Story ROSSO vs NALA, QG Club, samedi 26 décembre",
+      "quand": "2026-12-26T19:00",
+      "statut": "planifie"
     }
   ]
 }
