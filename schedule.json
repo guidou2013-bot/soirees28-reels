@@ -1950,6 +1950,15 @@
       "quand": "2026-12-24T10:30",
       "statut": "planifie",
       "caption_fb": "Nuit du samedi 26 au dimanche 27 décembre, 0h · QG Club, Saint-Prest\nROSSO vs NALA\nInfos : @qgchartres"
+    },
+    {
+      "id": "2026-12-24-qg-rosso-vs-nala-26-dec-story",
+      "titre": "QG Rosso vs Nala 26 dec story",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-24-qg-rosso-vs-nala-26-dec-story.jpg",
+      "caption": "Story ROSSO vs NALA, QG Club, samedi 26 décembre",
+      "quand": "2026-12-24T10:35",
+      "statut": "planifie"
     }
   ]
 }
