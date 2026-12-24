@@ -1994,6 +1994,15 @@
       "quand": "2026-12-25T10:30",
       "statut": "planifie",
       "caption_fb": "Samedi 26 décembre, 20h · Patinoire, place du 18-Octobre, Châteaudun\nSoirée Tempête de neige avec DJ Ama\nInfos : @villedechateaudun"
+    },
+    {
+      "id": "2026-12-25-chateaudun-tempete-de-neige-26-dec-story",
+      "titre": "Chateaudun tempete de neige 26 dec story",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-25-chateaudun-tempete-de-neige-26-dec-story.jpg",
+      "caption": "Story Soirée Tempête de neige, patinoire de Châteaudun, samedi 26 décembre",
+      "quand": "2026-12-25T10:35",
+      "statut": "planifie"
     }
   ]
 }
