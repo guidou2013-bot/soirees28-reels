@@ -2003,6 +2003,15 @@
       "caption": "Story Soirée Tempête de neige, patinoire de Châteaudun, samedi 26 décembre",
       "quand": "2026-12-25T10:35",
       "statut": "planifie"
+    },
+    {
+      "id": "2026-12-26-chateaudun-tempete-de-neige-26-dec-rappe",
+      "titre": "Chateaudun tempete de neige 26 dec rappel",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-26-chateaudun-tempete-de-neige-26-dec-rappe.jpg",
+      "caption": "Story Soirée Tempête de neige, patinoire de Châteaudun, samedi 26 décembre",
+      "quand": "2026-12-26T17:30",
+      "statut": "planifie"
     }
   ]
 }
