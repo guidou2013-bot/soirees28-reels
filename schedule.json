@@ -1875,7 +1875,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-25-le-22-dancehall-25-dec-rappel.jpg",
       "caption": "Story Soirée Généraliste & Dancehall, Le 22, 25 décembre",
       "quand": "2026-12-25T18:30",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1725983505818081",
+      "fb_done": true,
+      "ig_media_id": "18019507355759652",
+      "ig_done": true
     },
     {
       "id": "2026-12-23-le-22-dancehall-26-dec-post",
@@ -1947,7 +1951,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-25-qg-merry-christmas-25-dec-rappel.jpg",
       "caption": "Story F*CKING MERRY CHRISTMAS, QG Club, vendredi 25 décembre",
       "quand": "2026-12-25T19:00",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "2204073907146202",
+      "fb_done": true,
+      "ig_media_id": "18150049741596739",
+      "ig_done": true
     },
     {
       "id": "2026-12-24-qg-rosso-vs-nala-26-dec-post",
