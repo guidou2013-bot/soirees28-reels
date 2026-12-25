@@ -1992,8 +1992,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-25-chateaudun-tempete-de-neige-26-dec-post.jpg",
       "caption": "Samedi 26 décembre, 20h · Patinoire, place du 18-Octobre, Châteaudun\nSoirée Tempête de neige avec DJ Ama\nInfos : @villedechateaudun\n\n#chartres #soireeschartres #chartres28 #eureetloir #sortirachartres #soireechartres",
       "quand": "2026-12-25T10:30",
-      "statut": "planifie",
-      "caption_fb": "Samedi 26 décembre, 20h · Patinoire, place du 18-Octobre, Châteaudun\nSoirée Tempête de neige avec DJ Ama\nInfos : @villedechateaudun"
+      "statut": "publie",
+      "caption_fb": "Samedi 26 décembre, 20h · Patinoire, place du 18-Octobre, Châteaudun\nSoirée Tempête de neige avec DJ Ama\nInfos : @villedechateaudun",
+      "fb_post_id": "985111601348027_122141463747227974",
+      "fb_done": true,
+      "ig_media_id": "18074529530685846",
+      "ig_done": true
     },
     {
       "id": "2026-12-25-chateaudun-tempete-de-neige-26-dec-story",
@@ -2002,7 +2006,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-25-chateaudun-tempete-de-neige-26-dec-story.jpg",
       "caption": "Story Soirée Tempête de neige, patinoire de Châteaudun, samedi 26 décembre",
       "quand": "2026-12-25T10:35",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "2627518934342250",
+      "fb_done": true,
+      "ig_media_id": "18350685889259637",
+      "ig_done": true
     },
     {
       "id": "2026-12-26-chateaudun-tempete-de-neige-26-dec-rappe",
@@ -2020,8 +2028,10 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-28-cabanoniers-nouvel-an-complet-post.jpg",
       "caption": "Jeudi 31 décembre, 19h · Cabanoniers, Chartres\nLe Nouvel An des Fadas : COMPLET\nInfos : @cabanoniers\n\n#chartres #soireeschartres #chartres28 #eureetloir #sortirachartres #soireechartres #cabanoniers",
       "quand": "2026-12-28T10:30",
-      "statut": "planifie",
-      "caption_fb": "Jeudi 31 décembre, 19h · Cabanoniers, Chartres\nLe Nouvel An des Fadas : COMPLET\nInfos : @cabanoniers"
+      "statut": "partiel",
+      "caption_fb": "Jeudi 31 décembre, 19h · Cabanoniers, Chartres\nLe Nouvel An des Fadas : COMPLET\nInfos : @cabanoniers",
+      "fb_post_id": "122141464041227974",
+      "fb_done": true
     },
     {
       "id": "2026-12-28-cabanoniers-nouvel-an-complet-story",
