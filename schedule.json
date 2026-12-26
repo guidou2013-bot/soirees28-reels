@@ -1915,7 +1915,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-26-le-22-dancehall-26-dec-rappel.jpg",
       "caption": "Story Soirée Généraliste & Dancehall, Le 22, 26 décembre",
       "quand": "2026-12-26T18:30",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "3348053768719803",
+      "fb_done": true,
+      "ig_media_id": "18102892025676048",
+      "ig_done": true
     },
     {
       "id": "2026-12-24-qg-merry-christmas-25-dec-post",
@@ -2027,7 +2031,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-26-chateaudun-tempete-de-neige-26-dec-rappe.jpg",
       "caption": "Story Soirée Tempête de neige, patinoire de Châteaudun, samedi 26 décembre",
       "quand": "2026-12-26T17:30",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "1192165719947453",
+      "fb_done": true,
+      "ig_media_id": "17871506667679622",
+      "ig_done": true
     },
     {
       "id": "2026-12-28-cabanoniers-nouvel-an-complet-post",
