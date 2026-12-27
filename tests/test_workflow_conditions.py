@@ -103,6 +103,12 @@ class ConditionsDuWorkflow(unittest.TestCase):
         self.assertRegex(ligne_curl, r"--max-time\s+\d+")
         self.assertIn("exit 1", ligne_curl)  # un envoi rate fait echouer l'etape (bilan rouge sur GitHub)
 
+    def test_etat_sauvegarde_meme_si_la_publication_echoue(self):
+        e = self.etapes["Sauvegarder l'etat"]
+        self.assertEqual(e.get("if"), "always()")
+        self.assertIn("node depot.mjs", e["run"])
+        self.assertNotIn("-X theirs", e["run"])  # effacait une publication ajoutee par le PC entre-temps
+
     def test_evaluateur_refuse_la_syntaxe_inconnue(self):
         with self.assertRaises(ValueError):
             evaluer("contains(github.ref, 'main')", CRON)
