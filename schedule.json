@@ -2044,10 +2044,12 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-28-cabanoniers-nouvel-an-complet-post.jpg",
       "caption": "Jeudi 31 décembre, 19h · Cabanoniers, Chartres\nLe Nouvel An des Fadas : COMPLET\nInfos : @cabanoniers\n\n#chartres #soireeschartres #chartres28 #eureetloir #sortirachartres #soireechartres #cabanoniers",
       "quand": "2026-12-28T10:30",
-      "statut": "partiel",
+      "statut": "publie",
       "caption_fb": "Jeudi 31 décembre, 19h · Cabanoniers, Chartres\nLe Nouvel An des Fadas : COMPLET\nInfos : @cabanoniers",
       "fb_post_id": "122141464041227974",
-      "fb_done": true
+      "fb_done": true,
+      "ig_media_id": "18124035041469736",
+      "ig_done": true
     },
     {
       "id": "2026-12-28-cabanoniers-nouvel-an-complet-story",
@@ -2056,7 +2058,11 @@
       "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-28-cabanoniers-nouvel-an-complet-story.jpg",
       "caption": "Story Nouvel An des Fadas complet, Cabanoniers, jeudi 31 décembre",
       "quand": "2026-12-28T10:35",
-      "statut": "planifie"
+      "statut": "publie",
+      "fb_post_id": "2427057974757850",
+      "fb_done": true,
+      "ig_media_id": "18361851661255749",
+      "ig_done": true
     }
   ]
 }
