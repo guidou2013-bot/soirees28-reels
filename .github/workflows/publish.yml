@@ -88,3 +88,25 @@ jobs:
           $BILAN" \
             -d "disable_web_page_preview=true" > /dev/null \
             || { echo "::error::Bilan Telegram NON envoye (curl code $?)"; exit 1; }
+
+      # Releve des messages prives (GitHub, depot soirees-chartres) muette depuis plus de 30 h : dit une fois par jour.
+      # Pas de releve-vue.txt = la releve est sur le PC, rien a surveiller. Apres le Bilan : un rate ici ne fait pas dire "Reels en panne".
+      - name: Veille de la releve des messages
+        if: always() && github.event.inputs.dry_run != '1' && github.event.inputs.check_only != '1'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          git fetch -q origin main
+          [ -n "$(git ls-tree FETCH_HEAD releve-vue.txt)" ] || exit 0
+          vue="$(git show FETCH_HEAD:releve-vue.txt)"; jour="$(date -u +%F)"
+          t="$(date -ud "${vue:-illisible}" +%s 2>/dev/null)" || t=0
+          [ $(( $(date +%s) - t )) -gt 108000 ] || exit 0
+          [ "$(git show FETCH_HEAD:releve-alerte.txt 2>/dev/null)" != "$jour" ] || exit 0
+          curl -sS -f --max-time 30 -X POST "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" -d "chat_id=$TELEGRAM_CHAT_ID" \
+            --data-urlencode "text=La releve des messages prives (GitHub) n'a pas abouti depuis plus de 30 h (derniere reussie : ${vue:-illisible}). Les affiches recues ne sont plus lues. A transmettre a Claude." > /dev/null \
+            || { echo "::error::Alerte de la releve NON envoyee"; exit 1; }
+          export GIT_INDEX_FILE="$RUNNER_TEMP/veille"
+          git read-tree FETCH_HEAD
+          git update-index --add --cacheinfo "100644,$(echo "$jour" | git hash-object -w --stdin),releve-alerte.txt"
+          git push -q origin "$(git commit-tree "$(git write-tree)" -p FETCH_HEAD -m "alerte releve $jour"):refs/heads/main" || echo "::warning::Alerte envoyee mais pas notee : elle sera redite au passage suivant"
