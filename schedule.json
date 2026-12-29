@@ -2099,6 +2099,16 @@
       "caption": "Story SOIRÉE NOUVEL AN 2027, QG CLUB, jeudi 31 décembre",
       "quand": "2026-12-31T18:30",
       "statut": "planifie"
+    },
+    {
+      "id": "2026-12-30-reveillon-retro-gourmand-post",
+      "titre": "reveillon-retro-gourmand post",
+      "type": "photo",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-30-reveillon-retro-gourmand-post.jpg",
+      "caption": "Jeudi 31 décembre, 22h · Le Rétro Gourmand, Fontenay-sur-Eure\nSoirée dansante du Réveillon, DJ Teddy Prince\n\n#chartres #soireeschartres #chartres28 #eureetloir #sortirachartres #soireechartres #leretrogourmand",
+      "quand": "2026-12-30T09:30",
+      "statut": "planifie",
+      "caption_fb": "Jeudi 31 décembre, 22h · Le Rétro Gourmand, Fontenay-sur-Eure\nSoirée dansante du Réveillon, DJ Teddy Prince"
     }
   ]
 }
