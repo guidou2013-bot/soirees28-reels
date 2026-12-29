@@ -2109,6 +2109,15 @@
       "quand": "2026-12-30T09:30",
       "statut": "planifie",
       "caption_fb": "Jeudi 31 décembre, 22h · Le Rétro Gourmand, Fontenay-sur-Eure\nSoirée dansante du Réveillon, DJ Teddy Prince"
+    },
+    {
+      "id": "2026-12-30-reveillon-retro-gourmand-story",
+      "titre": "reveillon-retro-gourmand story",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-30-reveillon-retro-gourmand-story.jpg",
+      "caption": "Story Soirée dansante du Réveillon, Le Rétro Gourmand, jeudi 31 décembre",
+      "quand": "2026-12-30T09:35",
+      "statut": "planifie"
     }
   ]
 }
