@@ -2118,6 +2118,15 @@
       "caption": "Story Soirée dansante du Réveillon, Le Rétro Gourmand, jeudi 31 décembre",
       "quand": "2026-12-30T09:35",
       "statut": "planifie"
+    },
+    {
+      "id": "2026-12-31-reveillon-retro-gourmand-story-rappel",
+      "titre": "reveillon-retro-gourmand story rappel",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-31-reveillon-retro-gourmand-story-rappel.jpg",
+      "caption": "Story Soirée dansante du Réveillon, Le Rétro Gourmand, jeudi 31 décembre",
+      "quand": "2026-12-31T19:00",
+      "statut": "planifie"
     }
   ]
 }
