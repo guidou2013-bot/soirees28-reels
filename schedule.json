@@ -2145,6 +2145,15 @@
       "quand": "2026-12-30T16:30",
       "statut": "planifie",
       "caption_fb": "Mercredi 30 décembre, 17h · Le Welcome\nDERNIÈRE SOIRÉE AVANT CONGÉS\nInfos : @welcomechartres\nToutes les soirées : https://soirees28.velyria.fr"
+    },
+    {
+      "id": "2026-12-30-derniere-soiree-avant-conges-le-w-story",
+      "titre": "derniere-soiree-avant-conges-le-w story",
+      "type": "story",
+      "image": "https://guidou2013-bot.github.io/soirees28-reels/media/2026-12-30-derniere-soiree-avant-conges-le-w-story.jpg",
+      "caption": "Story DERNIÈRE SOIRÉE AVANT CONGÉS, Le Welcome, mercredi 30 décembre",
+      "quand": "2026-12-30T16:35",
+      "statut": "planifie"
     }
   ]
 }
