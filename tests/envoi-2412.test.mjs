@@ -21,6 +21,7 @@ function monter(posts) {
   const pc = join(d, 'pc'); mkdirSync(join(pc, 'media'), { recursive: true });
   g(d, 'init', '-q', '--bare', '-b', 'main', origine); g(pc, 'init', '-q', '-b', 'main'); regler(pc);
   for (const f of ['ajouter.mjs', 'depot.mjs']) copyFileSync(join(RACINE, f), join(pc, f));
+  writeFileSync(join(pc, 'lieux-arretes.json'), '{"surs":[],"proches":[],"autres":[]}');
   writeFileSync(join(pc, 'schedule.json'), JSON.stringify({ timezone: 'Europe/Paris', posts }, null, 2) + '\n');
   for (const p of posts) writeFileSync(join(pc, 'media', `${p.id}.jpg`), p.id);
   g(pc, 'remote', 'add', 'origin', origine); g(pc, 'add', '-A'); g(pc, 'commit', '-qm', 'depart'); g(pc, 'push', '-q', 'origin', 'main');

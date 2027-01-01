@@ -97,7 +97,9 @@ class Passage(unittest.TestCase):
         self.d = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, self.d, ignore_errors=True)
         self.addCleanup(os.chdir, os.getcwd())
+        self.addCleanup(setattr, publish, "SCHED", None)  # sinon test_doublon_ig (sans planning a lui) ecrit celui-ci dans le vrai depot
         os.chdir(self.d)
+        Path("lieux-arretes.json").write_text('{"surs": [], "proches": [], "autres": []}', encoding="utf-8")
 
     def ecrire(self, *posts, **tete):
         with open("schedule.json", "w", encoding="utf-8") as f:

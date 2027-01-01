@@ -1,6 +1,9 @@
 // Ajoute une publication au planning du robot Reels Soirees Chartres 28, depuis le PC (session du pont Telegram).
 // Usage :
 //   node ajouter.mjs <fichier media> <AAAA-MM-JJTHH:MM> <legende-instagram.txt> [--fb legende-facebook.txt] [--type story] [--titre "..."]
+//                    --lieu "Le Smile, Chartres" [--accord-lieu oui]
+//     --lieu : obligatoire des que lieux-arretes.json n'est pas vide (« aucun lieu » pour une pub de la page). Lieu qui ne veut
+//     plus etre relaye = refuse. --accord-lieu oui : le nom ressemble seulement, et c'est bien un autre lieu.
 //   node ajouter.mjs liste            -> publications a venir
 //   node ajouter.mjs retirer <id>     -> annule une publication ET supprime son fichier de media/ (en ligne aussi)
 //   node ajouter.mjs envoyer          -> envoie ce qui est reste sur le PC (reseau coupe pendant un ajout ou un retrait)
@@ -12,6 +15,7 @@
 // pousse sur GitHub, puis on attend que GitHub Pages le serve (Meta va le chercher par URL).
 import { readFileSync, writeFileSync, copyFileSync, existsSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { extname, basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ouvrirDepot } from './depot.mjs';
@@ -19,7 +23,7 @@ import { ouvrirDepot } from './depot.mjs';
 const ICI = dirname(fileURLToPath(import.meta.url));
 const PAGES = 'https://guidou2013-bot.github.io/soirees28-reels/media/';
 const SCHED = join(ICI, 'schedule.json');
-const { recevoir, pousser: envoyer } = ouvrirDepot(ICI);
+const { git, recevoir, pousser: envoyer } = ouvrirDepot(ICI);
 const lire = () => JSON.parse(readFileSync(SCHED, 'utf8'));
 const ecrire = (s) => writeFileSync(SCHED, JSON.stringify(s, null, 2) + '\n');
 /** Pas arrive en ligne = dit, avec la commande qui finit le travail. Jamais un « OK » de facade. */
@@ -46,6 +50,57 @@ const effacables = (s, posts) => {
 const aPurger = (s, maintenant = Date.now()) => effacables(s, s.posts.filter((p) =>
   !VIVANTS.includes(p.statut) && maintenant - Date.parse(p.quand + ':00+01:00') > JOURS_GARDE * 86400e3));
 const effacer = (noms) => { for (const n of noms) rmSync(join(ICI, 'media', n)); };
+
+// ---------- LIEUX A NE PLUS RELAYER (31/12/2026)
+// Depot PUBLIC : lieux-arretes.json ne contient que des empreintes, ecrites par la releve du robot des soirees
+// (lib/lieuArrete.js, empreintesPubliques). `surs` : refuse. `proches` : refuse sans accord. `autres` : noms d'autres lieux, retires
+// du texte avant de chercher. publish.py relit chaque publication avec les MEMES regles : changer les deux ensemble.
+const NOM_LISTE = 'lieux-arretes.json';
+const MOTS_MAX = 14;
+const lireListe = (texte) => {
+  const l = JSON.parse(texte.replace(/^\uFEFF/, ''));
+  for (const k of ['surs', 'proches', 'autres']) if (!Array.isArray(l?.[k]) || !l[k].every((x) => /^[0-9a-f]{16}$/.test(x))) throw new Error(`liste « ${k} » absente ou abimee`);
+  return l;
+};
+const mots = (s) => String(s || '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/œ/g, 'oe')
+  .replace(/([a-z]{2,})['’‘`´]([a-z])/g, '$1$2').split(/[^a-z0-9]+/).filter(Boolean);
+const empreinte = (f) => createHash('sha256').update(`soirees28|${f}`).digest('hex').slice(0, 16);
+/** Mots d'un texte, coupes en morceaux la ou le nom d'un AUTRE lieu a ete retire. */
+const sansAutres = (l, autres) => {
+  for (let n = Math.min(MOTS_MAX, l.length); autres.size && n; n--) for (let i = 0; i + n <= l.length; i++) {
+    if (autres.has(empreinte(l.slice(i, i + n).join(' ')))) return [...sansAutres(l.slice(0, i), autres), ...sansAutres(l.slice(i + n), autres)];
+  }
+  return l.length ? [l] : [];
+};
+/** Lieu ecrit sur la premiere ligne de la legende : « Jeudi, 22h · Le Smile, Chartres », « Story Titre, Le Smile, jeudi ». */
+const lieuEcrit = (caption, story) => {
+  const l = caption.split('\n')[0];
+  return `nom:${mots(story ? l.split(', ').slice(1, -1).join(', ') : l.split(' · ').slice(1).join(' · ')).join(' ')}`;
+};
+/** Empreintes de tout ce qu'un texte contient : suites de mots, morceaux entiers de ligne (« =x »), comptes cites (« @x »). */
+const empreintesDe = (texte, autres) => {
+  const r = new Set([...String(texte).toLowerCase().matchAll(/@([a-z0-9_]+(?:\.[a-z0-9_]+)*)/g)].map((m) => `@${m[1]}`));
+  for (const l of sansAutres(mots(texte), autres)) for (let i = 0; i < l.length; i++) for (let n = 1; n <= MOTS_MAX && i + n <= l.length; n++) r.add(l.slice(i, i + n).join(' '));
+  for (const x of String(texte).split(/[\n·,|]/)) { const l = mots(x); if (sansAutres(l, autres)[0]?.length === l.length) r.add(`=${l.join(' ')}`); }
+  return new Set([...r].map(empreinte));
+};
+/** Refuse l'ajout, ou rend les empreintes proches que l'accord couvre (gardees dans le planning : publish.py ne s'arrete pas dessus). */
+function verifierLieu(lieu, texte, ecrit, accord) {
+  let l;
+  try { l = lireListe(readFileSync(join(ICI, NOM_LISTE), 'utf8')); } catch (e) { console.error(`Ajout refuse : ${NOM_LISTE} absent ou illisible (${e.message.slice(0, 120)}).`); process.exit(1); }
+  try {
+    git('fetch', '-q', 'origin', 'main');
+    const loin = lireListe(git('show', `origin/main:${NOM_LISTE}`));
+    for (const k of ['surs', 'proches']) l[k] = [...new Set([...l[k], ...loin[k]])];
+  } catch { console.error('Liste des lieux a ne plus relayer NON verifiee en ligne : seule la copie de ce PC est appliquee.'); }
+  if (!l.surs.length && !l.proches.length) return [];
+  if (!mots(lieu).some((m) => m.length > 1)) { console.error('Ajout refuse : --lieu "<nom, commune>" obligatoire (des lieux ne veulent plus etre relayes). Pub de la page sans lieu : --lieu "aucun lieu".'); process.exit(1); }
+  const vues = empreintesDe(`${lieu}\n${texte}`, new Set(l.autres)).add(empreinte(`lieu:${mots(lieu).join(' ')}`)).add(empreinte(ecrit));
+  if (l.surs.some((x) => vues.has(x))) { console.error('Ajout refuse : ce lieu ne veut plus etre relaye.'); process.exit(1); }
+  const proches = l.proches.filter((x) => vues.has(x));
+  if (proches.length && accord !== 'oui') { console.error('Ajout refuse : le lieu ou la legende ressemble a un lieu qui ne veut plus etre relaye. Si c\'est bien un autre lieu : --accord-lieu oui.'); process.exit(1); }
+  return proches;
+}
 
 const [cmd, ...reste] = process.argv.slice(2);
 
@@ -124,6 +179,10 @@ const s0 = lire();
 // Annulee avant d'etre partie nulle part : on peut la remettre (24/12).
 const remplacable = (p) => p.id === id && p.statut === 'annule' && !p.fb_done && !p.ig_done;
 if (s0.posts.some((p) => p.id === id && !remplacable(p))) { console.error('Id deja present : ' + id); process.exit(1); }
+const titre = opts.titre || basename(fichier, ext);
+const caption = readFileSync(legendeFichier, 'utf8').trim();
+const captionFb = opts.fb ? readFileSync(opts.fb, 'utf8').trim() : null;
+const accordLieu = verifierLieu(opts.lieu, [titre, id, caption, captionFb].filter(Boolean).join('\n'), lieuEcrit(caption, opts.type === 'story'), opts['accord-lieu']); // avant toute copie
 const nomMedia = id + (video ? '.mp4' : '.jpg');
 const cible = join(ICI, 'media', nomMedia);
 
@@ -136,17 +195,17 @@ if (video) {
 } else if (ext === '.jpg' || ext === '.jpeg') copyFileSync(fichier, cible);
 else execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', fichier, '-q:v', '2', cible]);
 
-const caption = readFileSync(legendeFichier, 'utf8').trim();
 const post = {
   id,
-  titre: opts.titre || basename(fichier, ext),
+  titre,
   type: opts.type === 'story' ? 'story' : video ? 'reel' : 'photo',
   [video ? 'video' : 'image']: PAGES + nomMedia,
   caption,
   quand,
   statut: 'planifie',
 };
-if (opts.fb) post.caption_fb = readFileSync(opts.fb, 'utf8').trim();
+if (captionFb !== null) post.caption_fb = captionFb;
+if (accordLieu.length) post.accord_lieu = accordLieu;
 const s = lire();
 s.posts = s.posts.filter((p) => !remplacable(p));
 s.posts.push(post);

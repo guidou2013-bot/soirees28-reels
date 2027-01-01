@@ -54,6 +54,8 @@ class GraceRappel(unittest.TestCase):
         dossier = tempfile.mkdtemp()
         with open(os.path.join(dossier, "schedule.json"), "w", encoding="utf-8") as f:
             json.dump({"timezone": "Europe/Paris", "posts": [dict(p) for p in posts]}, f)
+        with open(os.path.join(dossier, "lieux-arretes.json"), "w", encoding="utf-8") as f:
+            f.write('{"surs": [], "proches": [], "autres": []}')
         appels = []
         publish.BILAN.clear()
         ancien = os.getcwd()

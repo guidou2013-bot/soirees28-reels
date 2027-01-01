@@ -19,6 +19,7 @@ function monter(posts) {
   const git = (...a) => execFileSync('git', a, { cwd: depot, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
   mkdirSync(join(depot, 'media'), { recursive: true });
   for (const f of ['ajouter.mjs', 'depot.mjs']) copyFileSync(join(RACINE, f), join(depot, f));
+  writeFileSync(join(depot, 'lieux-arretes.json'), '{"surs":[],"proches":[],"autres":[]}');
   writeFileSync(join(depot, 'schedule.json'), JSON.stringify({ timezone: 'Europe/Paris', posts }));
   for (const p of posts) writeFileSync(join(depot, 'media', p.image.split('/').pop()), 'image ' + p.id);
   execFileSync('git', ['init', '-q', '--bare', '-b', 'main', origine]);

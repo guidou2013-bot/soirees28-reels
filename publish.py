@@ -6,7 +6,7 @@
 Token = secret META_PAGE_TOKEN (utilisateur systeme ou token de Page) -> Page resolue via me/accounts.
 Medias heberges par GitHub Pages sur ce depot (dossier media/).
 """
-import hashlib, json, os, re, sys, time, urllib.parse, urllib.request
+import hashlib, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -21,6 +21,8 @@ FB_MAX_LEAD = timedelta(days=28)  # Meta refuse au-dela de 29 jours : on garde u
 PAGE_NAME_HINT = "soireeschartres28"
 BILAN = []  # lignes envoyees sur Telegram en fin de run
 SCHED = None  # planning en cours : ecrit au fil de l'eau par sauver() (24/12/2026, C13)
+ARRETS = {"surs": set(), "proches": set(), "autres": set()}  # lieux a ne plus relayer (31/12/2026), lus a chaque passage
+MOTS_MAX = 14
 
 
 DEJA_DIT = "arret-deja-dit"  # present : l'etape Telegram de publish.yml se tait
@@ -59,6 +61,56 @@ def arret(e):
         except Exception as x:  # planning illisible : on le dit a chaque passage plutot que jamais
             print(f"Arret non memorise : {x}")
     BILAN.append(f"ARRET : {texte[:250]}")
+
+
+def lire_arrets():
+    """Lieux a ne plus relayer (31/12/2026). Depot PUBLIC : des empreintes seulement, ecrites par la releve du robot des
+    soirees. Fichier absent ou abime = rien ne part, et c'est dit (arret)."""
+    try:
+        with open("lieux-arretes.json", encoding="utf-8-sig") as f:
+            liste = json.load(f)
+        r = {k: set(liste[k]) for k in ("surs", "proches", "autres") if isinstance(liste[k], list)}
+        if len(r) != 3 or not all(re.fullmatch("[0-9a-f]{16}", str(x)) for s in r.values() for x in s):
+            raise ValueError("mal forme")
+        return r
+    except Exception as e:
+        raise RuntimeError(f"lieux-arretes.json absent ou illisible ({type(e).__name__}) : AUCUNE publication ne part, par prudence. A transmettre a Claude.")
+
+
+def mots(s):
+    """Meme decoupage que ajouter.mjs et que le robot des soirees (lib/lieuArrete.js) : changer les trois ensemble."""
+    s = "".join(c for c in unicodedata.normalize("NFKD", s or "") if unicodedata.category(c)[0] != "M").lower().replace("œ", "oe")
+    return [m for m in re.split(r"[^a-z0-9]+", re.sub(r"([a-z]{2,})['’‘`´]([a-z])", r"\1\2", s)) if m]
+
+
+def empreinte(forme):
+    return hashlib.sha256(f"soirees28|{forme}".encode()).hexdigest()[:16]
+
+
+def sans_autres(l):
+    """Mots coupes en morceaux la ou le nom d'un AUTRE lieu (liste `autres`) a ete retire."""
+    for n in range(min(MOTS_MAX, len(l)) if ARRETS["autres"] else 0, 0, -1):
+        for i in range(len(l) - n + 1):
+            if empreinte(" ".join(l[i:i + n])) in ARRETS["autres"]:
+                return sans_autres(l[:i]) + sans_autres(l[i + n:])
+    return [l] if l else []
+
+
+def lieu_arrete(p):
+    """Titre, identifiant ou legendes nomment-ils un lieu a ne plus relayer ? Un nom seulement proche, accepte a l'ajout, passe."""
+    if not ARRETS["surs"] and not ARRETS["proches"]:
+        return False
+    texte = "\n".join(str(p[k]) for k in ("titre", "id", "caption", "caption_fb") if p.get(k))
+    formes = {"@" + c for c in re.findall(r"@([a-z0-9_]+(?:\.[a-z0-9_]+)*)", texte.lower())}
+    for l in sans_autres(mots(texte)):
+        formes |= {" ".join(l[i:i + n]) for i in range(len(l)) for n in range(1, min(MOTS_MAX, len(l) - i) + 1)}
+    for l in (mots(x) for x in re.split(r"[\n·,|]", texte)):
+        if sans_autres(l) == [l]:
+            formes.add("=" + " ".join(l))
+    ligne = str(p.get("caption") or "").split("\n")[0]  # « Jeudi, 22h · Le Smile, Chartres » ou « Story Titre, Le Smile, jeudi »
+    formes.add("nom:" + " ".join(mots(", ".join(ligne.split(", ")[1:-1]) if p.get("type") == "story" else " · ".join(ligne.split(" · ")[1:]))))
+    vues = {empreinte(f) for f in formes}
+    return bool(vues & ARRETS["surs"] or vues & (ARRETS["proches"] - set(p.get("accord_lieu") or [])))
 
 
 class Refus(RuntimeError):
@@ -288,7 +340,7 @@ def fb_story(page_id, p, est_video):
 
 
 def main():
-    global SCHED
+    global SCHED, ARRETS
     if not SYS_TOKEN:
         # 24/12/2026 (C13) : sortait en vert, donc plus rien ne partait sans que personne le sache.
         raise RuntimeError("META_PAGE_TOKEN absent ou vide : AUCUNE publication ne part. Secret a poser sur GitHub.")
@@ -305,6 +357,7 @@ def main():
 
     with open("schedule.json", encoding="utf-8") as f:
         sched = SCHED = json.load(f)
+    ARRETS = lire_arrets()
     tz = ZoneInfo(sched.get("timezone", "Europe/Paris"))
     now = datetime.now(tz)
     changed = 0
@@ -340,6 +393,19 @@ def traiter(p, page, ig_id, tz, now):
         limite = quand + timedelta(hours=GRACE_HOURS)
         motif_manque = f"plus de {GRACE_HOURS} h de retard"
     dans_fenetre = quand <= now <= limite
+
+    # LIEU QUI NE VEUT PLUS ETRE RELAYE (31/12/2026) : rien ne part, dit une fois. Statut inchange : heure passee, « manque ».
+    # Depot et journal publics : le planning ne garde qu'un drapeau, le detail part sur Telegram.
+    if lieu_arrete(p) and now <= limite:
+        print(f"RETENUE {p['id']}")
+        if not p.get("retenue"):
+            p["retenue"] = True
+            deja = [r for r, k in (("Facebook (Business Suite, Programme)", "fb_done"), ("Instagram", "ig_done")) if p.get(k)]
+            BILAN.append(f"RETENUE, lieu qui a demande l'arret : {titre} ({quand:%d/%m %H:%M}). Rien ne partira."
+                         + (f" DEJA envoyee a {' et '.join(deja)} : a supprimer a la main." if deja else "")
+                         + f" L'enlever du planning : node ajouter.mjs retirer {p['id']}")
+        return 0
+    p.pop("retenue", None)
 
     # FACEBOOK (feed) : programmation native, une seule fois
     if not story and not p.get("fb_done"):

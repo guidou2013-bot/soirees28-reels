@@ -27,6 +27,11 @@ node ajouter.mjs retirer <id>
 node ajouter.mjs envoyer            # réseau coupé pendant un ajout ou un retrait : finit le travail
 node ajouter.mjs purge              # liste les fichiers de plus de 7 jours ; purge --effacer les efface
 ```
+**Lieux qui ont demandé l'arrêt** (31/12/2026) : `lieux-arretes.json` est une liste d'empreintes écrite par la relève du robot des
+soirées, jamais à la main. Dès qu'elle n'est pas vide, un ajout demande `--lieu "Le Smile, Chartres"` (`--lieu "aucun lieu"` pour une
+vidéo de la page) ; un lieu arrêté est refusé, un nom proche aussi sauf `--accord-lieu oui`. `publish.py` retient une publication
+déjà programmée qui nomme un lieu arrêté et le dit une fois sur Telegram ; elle reste au planning, à retirer avec `retirer <id>`.
+
 Aucune purge automatique : seules `retirer` et `purge --effacer`, lancées à la main, effacent un fichier.
 `depot.mjs` : seul chemin d'envoi vers GitHub, PC et robot,
 il réunit les deux versions du planning publication par publication.
